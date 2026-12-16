@@ -283,7 +283,7 @@ section{padding:72px 0 0;scroll-margin-top:96px}
 .project:nth-child(3)::before{background:linear-gradient(90deg,#8b6cf0,#5a5ee6)}
 .project:nth-child(4)::before{background:linear-gradient(90deg,#1d6fb8,#e8a41c)}
 .project:nth-child(5)::before{background:linear-gradient(90deg,#e8a41c,#0fbfa2)}
-.project:nth-child(6)::before{background:linear-gradient(90deg,#0fbfa2,#6d4bd8)}
+.project:nth-child(6)::before{background:linear-gradient(90deg,#0fbfa2,#6d4bd8)} .project:nth-child(7)::before{background:linear-gradient(90deg,#a8d8c8,#f6d9a8,#c9c2f2)} .project:nth-child(7) .tag{color:var(--teal-deep)} .project .project-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px} .project .project-links .gh-link{margin-top:0}
 .project:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
 .project[hidden]{display:none}
 .project .tag{font-family:"IBM Plex Mono",monospace;font-size:.79rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-deep)}
@@ -555,12 +555,12 @@ footer{margin-top:64px;height:8px;
 </section>
 
 <section id="projects">
-  <div class="sec-head"><span class="no">05</span><h2>Academic Projects</h2><p>Predictive modelling, computer vision and healthcare AI</p></div>
+  <div class="sec-head"><span class="no">05</span><h2>Academic Projects</h2><p>E-commerce Analytics Dashboards, predictive modeling, computer vision and healthcare AI</p></div>
   <div class="filters" role="group" aria-label="Filter projects">
     <button type="button" data-filter="all" aria-pressed="true">All projects</button>
     <button type="button" data-filter="predictive" aria-pressed="false">Predictive modelling</button>
     <button type="button" data-filter="vision" aria-pressed="false">Computer vision</button>
-    <button type="button" data-filter="health" aria-pressed="false">Healthcare</button>
+    <button type="button" data-filter="health" aria-pressed="false">Healthcare</button><button type="button" data-filter="retail" aria-pressed="false">E-commerce analytics</button>
   </div>
   <div class="projects">
 
@@ -608,7 +608,7 @@ footer{margin-top:64px;height:8px;
       <p>Built a healthcare research ML project classifying tumours as malignant or benign from a dataset of 569 samples with 30 features. Compared Logistic Regression, Random Forest, SVM and Gradient Boosting, with Logistic Regression performing best.</p>
       <ul class="stats"><li>569 samples</li><li>30 features</li><li>98.2% accuracy</li><li>0.995 ROC-AUC</li></ul>
       <p class="rel"><strong>Industry relevance:</strong> supports earlier, evidence-based screening and diagnostic triage in healthcare research, showing how interpretable models can perform strongly on clinical tabular data.</p>
-      <a class="gh-link" href="https://github.com/asanwesha/breast-cancer-ml-classification" target="_blank" rel="noopener">View project on GitHub <span aria-hidden="true">↗</span></a>
+      <a class="gh-link" href="https://github.com/asanwesha/breast-cancer-ml-classification" target="_blank" rel="noopener">View project on GitHub <span aria-hidden="true">↗</span></a></article><article class="project" data-cat="retail"><span class="tag">E-commerce analytics · Interactive dashboard</span><h3>E-commerce Analytics Dashboard</h3><p>A light pastel interactive dashboard built on Kaggle Superstore data (9,994 order lines, Jan 2015–Dec 2018), bringing sales, profit and margin together in one view. KPI cards, slicers for year, quarter, category, region, segment and ship mode, and drill-down graphs by time, category, region, city, customer segment and product make it easy to see what is growing, what is losing money, and why.</p><ul class="stats"><li>$2.30M sales</li><li>12.5% profit margin</li><li>5,009 orders</li></ul><p class="rel"><strong>Industry relevance:</strong> helps e-commerce teams protect margin, plan stock and marketing, and focus effort where profit is strongest — applying the purchase behavior, sales pattern and ETL analysis from my National University of Singapore training to a live, decision-ready dashboard.</p><p class="project-links"><a class="gh-link" href="https://asanwesha.github.io/retail-analytics-dashboard/" target="_blank" rel="noopener">View live dashboard <span aria-hidden="true">↗</span></a><a class="gh-link" href="https://github.com/asanwesha/retail-analytics-dashboard" target="_blank" rel="noopener">View project on GitHub <span aria-hidden="true">↗</span></a></p>
     </article>
 
   </div>
